@@ -99,6 +99,19 @@ h1:before, .anchor:before {
     margin-top: -$scroll_offset;
 }
 
+#blog {
+    scroll-margin-top: 2rem;
+}
+
+.blog-placeholder {
+    display: inline-block;
+    margin: 0 0 1.5rem;
+    padding: 0.55em 0.9em;
+    border-left: 2px solid #d7dfe2;
+    background: #f6f8f9;
+    color: #535d63;
+}
+
 .badge {
     padding-left: 1rem;
     padding-right: 1rem;
