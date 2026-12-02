@@ -7,7 +7,7 @@
 
 # Site Settings
 title                    : "Jiawang Cao"
-description              : "Applied Scientist @ OpusClip"
+description              : "AI Engineer @ ByteDance"
 repository               : "jiawangcao/jiawangcao.github.io"
 google_scholar_stats_use_cdn : true
 
@@ -26,13 +26,13 @@ author:
   name             : "Jiawang Cao"
   avatar           : "images/android-chrome-512x512.png"
   bio              : "曹加旺"
-  location         : "California, USA; Shanghai, China"
+  location         : "Shanghai, China"
   employer         :
   pubmed           : 
   googlescholar    : "https://scholar.google.com/citations?user=UJ1OJPwAAAAJ"
   email            : "jwcao19@fudan.edu.cn"
   researchgate     :  # example: "https://www.researchgate.net/profile/yourprofile"
-  uri              : "jiawangcao.github.io"
+  uri              : "https://jiawangcao.github.io/"
   bitbucket        :
   codepen          :
   dribbble         :
